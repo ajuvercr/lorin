@@ -1,0 +1,9 @@
+{
+  "plugins": ["@sveltejs/prettier-plugin-svelte"],
+  "svelteStrictMode": false,
+  "svelteSortOrder": "scripts-markup-styles",
+  "svelteAllowShorthand": false,
+  "svelteBracketNewLine": true,
+  "svelteIndentScriptAndStyle": true,
+  "arrowParens": "always"
+}
